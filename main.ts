@@ -12,9 +12,12 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry line. First draft: plain wording, spelled-out numbers.
+// The entry line. Revised from the first draft: contractions for the
+// deadpan spoken voice, "3%" instead of the spelled-out number, and
+// "spending it" so the last charge reads as a life-choice budget the
+// owner is blowing on the flashlight. "find" replaces "look for".
 const LINE =
-  "I am at 3 percent and you are using my flashlight to look for the charger you are sitting on.";
+  "I'm at 3%, and you're spending it on my flashlight to find the charger you're sitting on.";
 
 function validate(line: string): void {
   if (typeof line !== "string") {
