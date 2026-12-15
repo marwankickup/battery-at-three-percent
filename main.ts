@@ -12,12 +12,21 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-// The entry line. Revised from the first draft: contractions for the
-// deadpan spoken voice, "3%" instead of the spelled-out number, and
-// "spending it" so the last charge reads as a life-choice budget the
-// owner is blowing on the flashlight. "find" replaces "look for".
+// The entry line. Round-6 revision: the flashlight/charger payoff
+// stays (it is what the top of the board rewards), but the line now
+// opens with the one detail only the battery can testify to — "you
+// ignored me at 20%". That gives the battery its all-day witness
+// arc (it warned, the owner chose not to listen, now it is at 3%),
+// a second recognisable beat before the punchline, and a verdict on
+// a choice rather than a complaint about a state. "spending me"
+// replaces "spending it" so the owner is spending the battery
+// itself, and "my flashlight" keeps the possessive grievance.
+// Rejected in drafting: strangers' lunches (funny image, but less
+// battery-specific), doomscrolling in bed and refreshing the same
+// three apps (both maxed the 25-word budget and delayed the punch),
+// and a 47-minute tiredness video (dropped the proven payoff).
 const LINE =
-  "I'm at 3%, and you're spending it on my flashlight to find the charger you're sitting on.";
+  "I'm at 3%: you ignored me at 20%, and now you're spending me on my flashlight to find the charger you're sitting on.";
 
 function validate(line: string): void {
   if (typeof line !== "string") {
